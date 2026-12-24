@@ -44,7 +44,6 @@ Member projects are open to everyone in the club. Each one has a Discord channel
 | --- | --- | --- | --- |
 | **AI NFL GM** | A model that prices every NFL player and draft pick the way a front office would: free-agent value, trade value, and where college prospects should go. Ends in a public trade calculator and draft board. | Active | [ai-nfl-gm](https://github.com/carletonai/ai-nfl-gm) |
 | **AI Pokémon Battle Trainer** | A reinforcement learning agent that learns to win Pokémon battles on Pokémon Showdown. | Active | [pokemon-battle-trainer](https://github.com/carletonai/pokemon-battle-trainer) |
-| **Drone Deer Detection** | Onboard computer vision that detects and clusters deer from a drone, aimed at the AEAC 2027 herd survey task. Built with [Blackbird UAV](https://blackbirduav.ca/). | Active | Repo coming soon <!-- TODO: link repo once it's public --> |
 
 Earlier work: [CuMind](https://github.com/carletonai/CuMind), a JAX-based reinforcement learning framework, and the [Rock-Paper-Scissors project](https://github.com/carletonai/Rock-Paper-Scissors-Project) from Fall 2019.
 
